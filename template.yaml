@@ -1,28 +1,18 @@
-
-# The fastest way to deploy this with a public HTTPS URL (without configuring API Gateway manually) 
-# is using AWS SAM with a Lambda Function URL.
-
 AWSTemplateFormatVersion: '2010-09-09'
 Transform: AWS::Serverless-2016-10-31
 
 Resources:
   WebAppFunction:
-    Type: AWS::Serverless::Function
+    Type: AWS::Serverless::WebFunction
     Properties:
+      Runtime: nodejs24.x
       CodeUri: .
-      Handler: app.main.handler
-      Runtime: python3.12
-      Architectures:
-        - x86_64
-      FunctionUrlConfig:
-        AuthType: NONE
-        Cors:
-          AllowOrigins:
-            - "*"
-          AllowMethods:
-            - "*"
+      EntryPoint: app/server.mjs
+      Timeout: 30
+      AuthType: ApplicationManaged
+      EndpointType: HomeRegion
 
 Outputs:
   WebAppUrl:
-    Description: "Public URL for your Lambda Web App"
-    Value: !GetAtt WebAppFunctionUrl.FunctionUrl
+    Description: "Public HTTPS Endpoint for your Lambda Web Function"
+    Value: !Sub "https://${WebAppFunctionEndpoint.DomainName}"
