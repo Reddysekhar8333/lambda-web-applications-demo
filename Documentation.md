@@ -245,7 +245,7 @@ To remove all provisioned AWS resources and avoid ongoing S3 storage charges:
 ![AWS Lambda Web Function Dashboard](ScreenShorts\lambda-web-functions.png)
 
 ### 3. GitHub Actions CI/CD Deployment Output
-![GitHub Actions Successful Deployment](ScreenShorts\cicd-pipeline.png)
+![GitHub Actions Successful Deployment](https://github.com/Reddysekhar8333/lambda-web-applications-demo/blob/main/ScreenShorts/cicd-pipeline.png)
 
 ### 4. AWS CloudFormation Stack Resources
 ![CloudFormation Stack Resources](ScreenShorts\cloud-formation-stacks.png)
