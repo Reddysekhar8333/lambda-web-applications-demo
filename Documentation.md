@@ -239,13 +239,13 @@ To remove all provisioned AWS resources and avoid ongoing S3 storage charges:
 ## Screenshots
 
 ### 1. Live Web Application UI
-![Live Serverless Task Manager UI](ScreenShorts\task-manager-api.png)
+![Live Serverless Task Manager UI](https://github.com/Reddysekhar8333/lambda-web-applications-demo/blob/main/ScreenShorts\task-manager-api.png)
 
 ### 2. AWS Lambda Web Function Console
-![AWS Lambda Web Function Dashboard](ScreenShorts\lambda-web-functions.png)
+![AWS Lambda Web Function Dashboard](https://github.com/Reddysekhar8333/lambda-web-applications-demo/blob/main/ScreenShorts/cloud-formation-stacks.png)
 
 ### 3. GitHub Actions CI/CD Deployment Output
 ![GitHub Actions Successful Deployment](https://github.com/Reddysekhar8333/lambda-web-applications-demo/blob/main/ScreenShorts/cicd-pipeline.png)
 
 ### 4. AWS CloudFormation Stack Resources
-![CloudFormation Stack Resources](ScreenShorts\cloud-formation-stacks.png)
+![CloudFormation Stack Resources](https://github.com/Reddysekhar8333/lambda-web-applications-demo/blob/main/ScreenShorts\cloud-formation-stacks.png)
